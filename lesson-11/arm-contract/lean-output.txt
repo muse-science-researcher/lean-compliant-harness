@@ -1,0 +1,16 @@
+Lesson11.lean:135:8: warning: declaration uses `sorry`
+Lesson11.lean:147:8: warning: declaration uses `sorry`
+Lesson11.lean:170:8: warning: declaration uses `sorry`
+Lesson11.lean:185:8: warning: declaration uses `sorry`
+Lesson11.lean:206:8: warning: declaration uses `sorry`
+Lesson11.lean:216:8: warning: declaration uses `sorry`
+'prime_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'pnt_debt' depends on axioms: [propext, sorryAx]
+'twin_prime_infinite_debt' depends on axioms: [sorryAx]
+'even_difference_debt' depends on axioms: [sorryAx]
+'even_diff_zero_distinct_refuted' does not depend on any axioms
+'weak_goldbach_debt' depends on axioms: [sorryAx]
+'rh_equiv_debt' depends on axioms: [propext, sorryAx]
+'avg_gap_debt' depends on axioms: [propext, sorryAx]
+'max_gap_refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'consecutive_3_5' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+Pass1Attempt.lean:7:4: error(lean.unknownIdentifier): Unknown identifier `IncrementIsAuditability`
+
+Note: It is not possible to treat `IncrementIsAuditability` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+Pass1Attempt.lean:11:4: error(lean.unknownIdentifier): Unknown identifier `FunctionallyClose`
+
+Note: It is not possible to treat `FunctionallyClose` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+Pass1Attempt.lean:15:4: error(lean.unknownIdentifier): Unknown identifier `BundleIsDifference`
+
+Note: It is not possible to treat `BundleIsDifference` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+Pass1Attempt.lean:19:9: error(lean.unknownIdentifier): Unknown identifier `AttentiveStrongSubstrate`
+
+Note: It is not possible to treat `AttentiveStrongSubstrate` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.
+Pass1Attempt.lean:19:40: error(lean.unknownIdentifier): Unknown identifier `CorrectnessIncrement`
+
+Note: It is not possible to treat `CorrectnessIncrement` as an implicitly bound variable here because the `autoImplicit` option is set to `false`.

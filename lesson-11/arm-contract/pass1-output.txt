@@ -1,0 +1,3 @@
+Pass1Attempt.lean:20:45: error(lean.unknownIdentifier): Unknown identifier `Real.log`
+Pass1Attempt.lean:23:18: error(lean.unknownIdentifier): Unknown identifier `RiemannHypothesis`
+Pass1Attempt.lean:23:61: error(lean.unknownIdentifier): Unknown identifier `Li`

@@ -1,0 +1,11 @@
+'Lesson12.finite_sample_does_not_determine_universal' depends on axioms: [propext]
+'Lesson12.no_increment_on_sample_not_universal' depends on axioms: [propext]
+'Lesson12.debt_kinds_are_distinct' does not depend on any axioms
+'Lesson12.same_verdict_different_debt_kind' does not depend on any axioms
+'Lesson12.debt_kind_not_recoverable_from_verdict' does not depend on any axioms
+'Lesson12.evidence_not_recoverable_from_verdict' does not depend on any axioms
+'Lesson12.audit_fields_distinguish_records' does not depend on any axioms
+'Lesson12.absence_in_known_set_not_absence_everywhere' depends on axioms: [propext, Quot.sound]
+'Lesson12.claimed_bundle_has_all_features' does not depend on any axioms
+'Lesson12.one_nonlean_artifact_refutes_all_lean' does not depend on any axioms
+'Lesson12.repayment_transfers' does not depend on any axioms
