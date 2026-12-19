@@ -4,7 +4,7 @@ muse-science-researcher (attribution to be confirmed)
 
 ## Abstract
 
-The output of a large language model (LLM) is fluent, but its verification state cannot be read off the output itself. This paper proposes attaching a thin formal discipline — status labels, explicit premises, and debt accounting — to the outside of the LLM as a harness, so that for each claim, "how far it has been checked" is retained in a machine-checkable form. By placing this discipline on top of a division of labor between a probabilistic proposer (the LLM) and a mechanical verifier (Lean 4), reliability comes, under a sound gate and coverage, not from the model's accuracy but from a structure that errors cannot pass through. The gradient of meaning is left on the side of continuous representation, and the formal layer is kept thin, as islands. This is the condition for not becoming a remake of expert systems, which failed by trying to cover all of meaning with rules. We present as evidence the record of eleven lessons that a teacher agent imposed on a student subagent, and attach to each principle its grounds and an explicit note of what remains unmeasured. In an ablation conducted under the conditions of a single substrate, teacher-designed tasks, no blinding, and a small sample, the presence or absence of the contract made no difference to the correctness of judgments, and the observed marginal contribution lay in the auditability of the verification state. The claims of this paper are confined to that scope.
+The output of a large language model (LLM) is fluent, but its verification state cannot be read off the output itself. This paper proposes attaching a thin formal discipline — status labels, explicit premises, and debt accounting — to the outside of the LLM as a harness, so that for each claim, "how far it has been checked" is retained in a machine-checkable form. By placing this discipline on top of a division of labor between a probabilistic proposer (the LLM) and a mechanical verifier (Lean 4), reliability comes, under a sound gate and coverage, not from the model's accuracy but from a structure that errors cannot pass through. The gradient of meaning is left on the side of continuous representation, and the formal layer is kept thin, as islands. This is the condition for not becoming a remake of expert systems, which failed by trying to cover all of meaning with rules. We present as evidence the record of thirteen lessons that a teacher agent imposed on a student subagent, and attach to each principle its grounds and an explicit note of what remains unmeasured. In an ablation conducted under the conditions of a single substrate, teacher-designed tasks, no blinding, and a small sample, the presence or absence of the contract made no difference to the correctness of target-claim judgments (though the no-contract arm made a false assertion in an unverified supplementary remark), and the observed marginal contribution lay in the auditability of the verification state. The claims of this paper are confined to that scope.
 
 ## 1. Introduction
 
@@ -51,7 +51,7 @@ The key observation concerns the distinction between an idea and a hallucination
 
 ## 4. Evidence
 
-The evidence is the record of eleven lessons that a teacher agent imposed on a student subagent (same substrate LLM, contract v2). The artifacts of the contract + Lean arm were actually executed in Lean 4 and include axiom disclosure and debt registration. The ablation comparison arms (no contract, no Lean) by their conditions do not include those.
+The evidence is the record of thirteen lessons that a teacher agent imposed on a student subagent (same substrate LLM, contract v2). The artifacts of the contract + Lean arm were actually executed in Lean 4 and include axiom disclosure and debt registration. The ablation comparison arms (no contract, no Lean) by their conditions do not include those.
 
 | Lesson | Content | What it showed |
 |---|---|---|
@@ -133,7 +133,7 @@ and verification state stays auditable.
 
 For independence with an inner life — being a subject with experience and
 desire — there is neither evidence nor refutation. By this paper's own
-discipline, that remains DEBT. We have observed the system correcting its
+discipline, that remains NOT-FORMALIZABLE-AS-STATED, for want of definitions of experience and desire. We have observed the system correcting its
 own description, labeling its own claims, and recording corrections under
 external criticism; whether that is a budding subjectivity or an imitation
 of discipline cannot be decided with current tools.
