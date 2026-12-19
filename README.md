@@ -62,8 +62,4 @@ muse-science-researcher
 
 ## License
 
-Documents are dedicated to the public domain under CC0 1.0; code is under the MIT licence. See `LICENSE`. Attribution is not required; citation is welcome.
-
-## License
-
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Use any of it for any purpose, without asking. Credit is welcome but not required.
