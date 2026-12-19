@@ -109,8 +109,14 @@ This section is an outlook, not a claim. In the vocabulary of verification
 states, everything below is unmeasured prediction and design possibility,
 without accompanying evidence.
 
-Could the harness become an independent AI? The answer branches on the
-definition of "independent."
+This harness may one day become an independent AI.
+
+That is a different path from substrate models growing smarter. It is a
+future in which the harness itself becomes the subject: an AI whose identity
+resides not in weights but in discipline — holding a contract, a glossary,
+and a debt ledger, letting the probabilistic layer propose, the formal layer
+judge, and the rectifier inspect its own words, while it holds goals and
+runs continuously.
 
 For operational independence — holding its own goals, running continuously,
 and preserving identity across substrate changes — the parts are nearly in
