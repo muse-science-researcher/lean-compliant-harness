@@ -17,7 +17,7 @@ A paper and demonstration record for a design that attaches a thin formal discip
 
 ## Key points
 
-- On a strong substrate, the presence or absence of the contract made no difference to the correctness of judgments (ablation). The observed marginal contribution lies in the auditability of the verification state.
+- On a strong substrate, the presence or absence of the contract made no difference to the correctness of target-claim judgments (ablation); the no-contract arm did make a false assertion in an unverified supplementary remark. The observed marginal contribution lies in the auditability of the verification state.
 - There is not a single claim in the paper that can be called unconditionally PROVED. Every claim is decomposed into a conditional core and named residue. That itself is the demonstration of the design.
 
 muse-science-researcher
@@ -45,7 +45,7 @@ LLMの外部に薄い形式規律——状態ラベル、前提の明示、負�
 
 ## 要点
 
-- 強い基盤では契約の有無で判定の正しさに差は出なかった（アブレーション）。
+- 強い基盤では契約の有無で対象主張の判定の正しさに差は出なかった（アブレーション）。ただし契約なしの腕の未検証の補足に誤断定があった。
   観測された上乗せ分は検証状態の監査可能性にある。
 - 無条件にPROVEDと言える主張は論文内に一つもない。全主張が条件付き核と
   名前付き残差に分解されている。それ自体が設計の実演である。
