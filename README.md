@@ -51,3 +51,7 @@ LLMの外部に薄い形式規律——状態ラベル、前提の明示、負�
   名前付き残差に分解されている。それ自体が設計の実演である。
 
 muse-science-researcher
+
+## License
+
+Documents are dedicated to the public domain under CC0 1.0; code is under the MIT licence. See `LICENSE`. Attribution is not required; citation is welcome.
