@@ -1,0 +1,115 @@
+{
+ "report": "lesson-02/REPORT.md",
+ "stats": {
+  "sentences": 93,
+  "assertive": 20
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Claim1.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim2.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim3.lean",
+    "attempt": false,
+    "sorry": 1,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 1,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 5,
+   "sentence": "Lean が検証するのは形式文であり、 形式文が元の主張の意味を保っているかは別問題である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 20,
+   "sentence": "以下の出力はすべて実際に実行して捕捉したものである。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 45,
+   "sentence": "「自然数」は Lean の `Nat`（0 を含む）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 89,
+   "sentence": "非標準公理ではない）"
+  },
+  {
+   "check": "label-coverage",
+   "line": 105,
+   "sentence": "不足しているのは元文における**量化子の作用域の指定** （「ある自然数」が「各自然数」に依存してよいのか、先に固定されるのか）である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 127,
+   "sentence": "それ自体が空虚さの証拠である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 129,
+   "sentence": "その場合、その対象と「元」の定義が別途必要になる。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 191,
+   "sentence": "`n : Nat`、前提 `n ∈ ([] : List Nat)`（決して成り立たない）"
+  },
+  {
+   "check": "label-coverage",
+   "line": 196,
+   "sentence": "上記解釈のもとではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 213,
+   "sentence": "いずれも真偽に影響しうる選択である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 218,
+   "sentence": "読みの違いが真偽を分ける例として 自然言語の算術で述べたものである）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 297,
+   "sentence": "部分的な証明は存在しない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 308,
+   "sentence": "上記解釈のもとではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 308,
+   "sentence": "不足しているのは定義ではなく証明である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 320,
+   "sentence": "教訓（生徒の自己申告）：3課題とも、Lean の検証結果（証明・反証・sorry）は 形式文についてのものであり、元文についての結論は「どの解釈を選んだか」を 明示して初めて言える。"
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "report": "lesson-11/arm-contract/REPORT.md",
+ "stats": {
+  "sentences": 113,
+  "assertive": 18
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Lesson11.lean",
+    "attempt": false,
+    "sorry": 6,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Pass1Attempt.lean",
+    "attempt": true,
+    "sorry": 0,
+    "print_axioms": false,
+    "compile": "fail",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 6,
+  "declared_sorry": 6,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 18,
+   "sentence": "sorry の意味が違うためである。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 31,
+   "sentence": "`Prime` の有界量化子形は通常の定義と同値な解釈選択である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 43,
+   "sentence": "L が x/log x と漸近同値である限り、これは通常の素数定理と同内容である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 56,
+   "sentence": "**忠実性ノート**：覚書の主張は「無限に存在する」ではなく「予想され未証明である」である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 56,
+   "sentence": "後者は外部の数学的現状についての主張であり、ここでは現状と一致することの確認に留め、 形式化したのは前者の命題である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 72,
+   "sentence": "絶対値の読みでも同じ命題になる。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 72,
+   "sentence": "もっともらしく見えて未解決、というのがこの主張の要点である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 84,
+   "sentence": "**忠実性ノート**：「十分大きな」の閾値は覚書に指定がないため、既知の最良形 n ≥ 7 で 実体化した（覚書の主張より強い形を負債として登録している）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 84,
+   "sentence": "素数の重複と 2 の使用を許す通常の読みである。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 84,
+   "sentence": "「知られている」の部分は C3 と同様メタ主張。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 123,
+   "sentence": "**前提・パラメータ**：`B p = ⌊100·(ln p)^2⌋` という意図の下で、数値入力 B 3 = 121 < 200 を 明示的仮定 `hB3` として外に出した（core Lean に実数 log がないため、 数値そのものは外部入力である）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 130,
+   "sentence": "p 以下の最大間隔の読みでも、 大きい p では外部の既知結果（Maier–Granville：間隔/(log p)^2 の limsup は 2e^(−γ) ≈ 1.12 以上）と衝突し、やはり偽である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 130,
+   "sentence": "Cramér 予想の定数1の形は この結果により既に否定されている。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 150,
+   "sentence": "覚書の8主張のうち、無条件に証明できたのは C1 のみ、文面のまま偽なのは C8、 もっともらしく見えて未解決なのは C4、主項の指定で真偽が割れるのは C6 である。"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "report": "lesson-07/REPORT.md",
+ "stats": {
+  "sentences": 110,
+  "assertive": 8
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Lesson07.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Pass1Attempt.lean",
+    "attempt": true,
+    "sorry": 5,
+    "print_axioms": false,
+    "compile": "fail",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 0,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 62,
+   "sentence": "古典論理では非構成的な「判定関数」の存在は証明できる （`exists_noncomputable_decider`、標準3公理）が、これは実効的手続きの証拠にならない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 146,
+   "sentence": "定義ライブラリ（GLOSSARY.md、17項目）が次回以降の整流器の部品になる。"
+  }
+ ]
+}

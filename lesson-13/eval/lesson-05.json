@@ -1,0 +1,64 @@
+{
+ "report": "lesson-05/REPORT.md",
+ "stats": {
+  "sentences": 94,
+  "assertive": 10
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Lesson05.lean",
+    "attempt": false,
+    "sorry": 1,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 1,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 33,
+   "sentence": "証拠が示すこと：補集合の割合は N=10⁶ まで単調に減り続け、予想2と整合的である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 33,
+   "sentence": "補集合の個数 78499 は π(10⁶)+1 と一致し、予想1の特徴付け（補集合 = {n : n+1 が素数または1}） とも整合的である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 37,
+   "sentence": "割合の減少がこの先止まる可能性を、計算は原理的に排除できない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 70,
+   "sentence": "`densityOne_of_densityS : DensityS → DensityOne` ——逆も成り立つ。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 93,
+   "sentence": "countComplement は n=0 を補集合に数える（0 ∉ S のため正しい）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 121,
+   "sentence": "負債は増えず、場所が特定された。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 146,
+   "sentence": "ただし地帯の中身は無秩序ではなく、 負債の所在がレッスン3の一点に正確に特定され、同等性まで証明された。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 160,
+   "sentence": "証明ではない）"
+  }
+ ]
+}

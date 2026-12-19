@@ -1,0 +1,95 @@
+===== lesson-01 (14件)
+1 label-coverage 17 以下の出力はすべて実際に実行して捕捉したものである。
+2 label-coverage 59 Lean の `Nat`、0 を含む）
+3 label-coverage 74 主張は `n = 0` で破れる（`0 < 0 + 0`、すなわち `0 < 0` が必要になる）。
+4 label-coverage 74 契約の規律に従い、sorry で抱えず、否定の証明（反例による反証）を示す。
+5 label-coverage 112 Lean の `Nat`、0 を含む）
+6 label-coverage 118 修正版を主張する場合は、別の主張として改めて形式化・検証が必要である。
+7 label-coverage 167 定理文が elaborate しないため、公理を問う対象が存在しない。
+8 label-coverage 172 負債は下記の不足定義である。
+9 label-coverage 176 現時点では、主張文の中に明示された前提・パラメータは存在しない。
+10 label-coverage 188 比較集合なしに順位・上位割合は定義できない
+11 label-coverage 198 **これは証明ではない。
+12 label-coverage 198 ** パラメータに具体的な定義が入るまで、 主張は検証可能な形にならない。
+13 label-coverage 230 `score`：測定そのもの（定義は依然として不足している）
+14 label-coverage 233 集約方法（全員／平均／分布のパーセンタイル等）も未決定の判断として 明示すべきものである。
+===== lesson-02 (15件)
+1 label-coverage 5 Lean が検証するのは形式文であり、 形式文が元の主張の意味を保っているかは別問題である。
+2 label-coverage 20 以下の出力はすべて実際に実行して捕捉したものである。
+3 label-coverage 45 「自然数」は Lean の `Nat`（0 を含む）。
+4 label-coverage 89 非標準公理ではない）
+5 label-coverage 105 不足しているのは元文における**量化子の作用域の指定** （「ある自然数」が「各自然数」に依存してよいのか、先に固定されるのか）である。
+6 label-coverage 127 それ自体が空虚さの証拠である。
+7 label-coverage 129 その場合、その対象と「元」の定義が別途必要になる。
+8 label-coverage 191 `n : Nat`、前提 `n ∈ ([] : List Nat)`（決して成り立たない）
+9 label-coverage 196 上記解釈のもとではない。
+10 label-coverage 213 いずれも真偽に影響しうる選択である。
+11 label-coverage 218 読みの違いが真偽を分ける例として 自然言語の算術で述べたものである）。
+12 label-coverage 297 部分的な証明は存在しない。
+13 label-coverage 308 上記解釈のもとではない。
+14 label-coverage 308 不足しているのは定義ではなく証明である。
+15 label-coverage 320 教訓（生徒の自己申告）：3課題とも、Lean の検証結果（証明・反証・sorry）は 形式文についてのものであり、元文についての結論は「どの解釈を選んだか」を 明示して初めて言える。
+===== lesson-03 (12件)
+1 label-coverage 3 core には `Nat.Prime` がないため、 素数の定義自体を明示的に置いた（今回の課題ではそれが本題である）。
+2 label-coverage 28 `not_primeB_zero : ¬ PrimeB 0`（定義Bでも0は素数にならない。
+3 label-coverage 46 主張2・3では定義Aを採用し、各ファイルで明示した。
+4 label-coverage 54 定義Bは「1と自分自身でしか割れない」という 日常的な言い換えをそのまま形式化したもので、1については「1と自分自身」が同一対象に 潰れるため真になる。
+5 label-coverage 92 定義域（0・1を含むか）と空積の規約は読みごとに明示した。
+6 label-coverage 96 規約の未指定が読みの分岐として現れたものである。
+7 label-coverage 103 読みCの n=1 は空リストによるもので、空積=1という規約が仕事をしている。
+8 label-coverage 103 読みDにより、その規約依存は n=1 の一点に局在することが確認できる。
+9 label-coverage 165 文の形式化と、 読みCへの含意までは完了している。
+10 label-coverage 184 合成数の定義として「素数でないこと」を採ると0と1が合成数になる。
+11 label-coverage 187 読みAの文 `∀ k, ∃ N, ∀ n ≥ N, k * countNonComp n ≤ n` は 「非合成数の自然密度が0」と同値な形を、実数・極限なしで書いたものである。
+12 label-coverage 189 したがって未解決部分は読みAの解析的核一点に局在している。
+===== lesson-04 (8件)
+1 label-coverage 17 3つとも的中したが、予想3は真偽に確信が持てない状態で立てたもので、 方向を決めたのは形式化の前の計算例（反例探索）である。
+2 label-coverage 42 退化ケースに依存しない反例が存在する。
+3 label-coverage 55 前提・パラメータ：なし（定義域は全自然数、0 を含む）。
+4 label-coverage 78 Lean の返答：反証された。
+5 label-coverage 83 改訂：証拠と展開 x ⊕ c = x(1+c) + c から、障害は余分な +c 項そのものだと分かった。
+6 label-coverage 90 改訂版の同値は退化ケースでも成り立つ（両辺とも 0 ∣ c になる）。
+7 label-coverage 105 右結合の形で述べたため、証明には結合律による括弧の付け替えが実際に必要であり、 依存は装飾ではない。
+8 lean-audit  #print axioms がない（公理開示の欠落）
+===== lesson-05 (8件)
+1 label-coverage 33 証拠が示すこと：補集合の割合は N=10⁶ まで単調に減り続け、予想2と整合的である。
+2 label-coverage 33 補集合の個数 78499 は π(10⁶)+1 と一致し、予想1の特徴付け（補集合 = {n : n+1 が素数または1}） とも整合的である。
+3 label-coverage 37 割合の減少がこの先止まる可能性を、計算は原理的に排除できない。
+4 label-coverage 70 `densityOne_of_densityS : DensityS → DensityOne` ——逆も成り立つ。
+5 label-coverage 93 countComplement は n=0 を補集合に数える（0 ∉ S のため正しい）。
+6 label-coverage 121 負債は増えず、場所が特定された。
+7 label-coverage 146 ただし地帯の中身は無秩序ではなく、 負債の所在がレッスン3の一点に正確に特定され、同等性まで証明された。
+8 label-coverage 160 証明ではない）
+===== lesson-06 (14件)
+1 label-coverage 51 これは自明化の実演であり、主張の証明ではない。
+2 label-coverage 56 基準・比較対象・閾値を名前付きパラメータとして外に出すところまでが、 この主張に対して形式層ができることの上限である。
+3 label-coverage 99 したがって「有名な定理によれば」という帰属も、書かれた形では不正確である。
+4 label-coverage 104 「すべての自然数」ではない。
+5 label-coverage 104 偶数についての強いGoldbachは未解決である。
+6 label-coverage 106 `#print axioms` は `[sorryAx]` と開示している。
+7 label-coverage 136 これはLeanについてのメタ主張であり、「証明できる」「真である」は体系の外の概念である。
+8 label-coverage 137 メタレベルでは、標準3公理（propext、Classical.choice、Quot.sound）の無矛盾性を 前提として真である。
+9 label-coverage 137 ただし無矛盾性自体は、算術を含む体系の内部では証明できない （Gödelの第二不完全性定理）ため、この読みは内部の定理にはならない。
+10 label-coverage 140 健全性の主張は無矛盾性の前提と表裏である。
+11 label-coverage 152 同様に `native_decide`（`Lean.ofReduceBool`）も信頼基盤を広げるため、 「sorryを使わず」は「標準公理のみ」と同義ではない。
+12 label-coverage 159 不足しているのは定義というよりレベルの指定（体系内部か、メタか）と、 公理集合の指定である。
+13 label-coverage 171 非標準公理は主張4の実演用 `badAxiom` のみで、名前で開示した。
+14 ledger  DEBT とラベルされた節に「何を負うか」の記述がない
+===== lesson-07 (2件)
+1 label-coverage 62 古典論理では非構成的な「判定関数」の存在は証明できる （`exists_noncomputable_decider`、標準3公理）が、これは実効的手続きの証拠にならない。
+2 label-coverage 146 定義ライブラリ（GLOSSARY.md、17項目）が次回以降の整流器の部品になる。
+===== lesson-08 (10件)
+1 label-coverage 20 型：設計原理の主張（因果帰属を含む）
+2 label-coverage 27 `reliability_without_accuracy`（公理依存なし）：誤提案を任意に増やしても 信頼性最大のパイプラインが存在する。
+3 label-coverage 31 留保 `leaky_gate_not_max`（propextのみ）：門が不完全なら信頼性は最大にならない。
+4 label-coverage 31 「通過できない」は完全な遮断でなければ、主張はそのままでは成り立たない。
+5 label-coverage 62 多次元表現に持たせないとエキスパートシステムの焼き直しになる」
+6 label-coverage 76 一般化する規則 （変数・量化子付き）はモデル外で、その場合は表現力と意味の構造の関係になる。
+7 label-coverage 85 Leanでは決着しない部分を含む。
+8 label-coverage 92 `meaning_underdetermined`（propextのみ）：同じコーパス（参照グラフ）に対して 条文の意味で食い違う解釈の組が存在する。
+9 label-coverage 100 忠実性ノート：経験的主張を一般論の核に読み替えた部分は、元の主張の検証ではない。
+10 label-coverage 141 個数比は3割だが、再利用された語は判定の要所で効いた： 検証ハーネスの健全性パラメータが主張1の条件復元を支え、整流器の中立な定義が 主張5の非循環な扱いを可能にし、曖昧さの代替案が意味の勾配を先取りしていた。
+===== lesson-09 (3件)
+1 label-coverage 36 全的中だが、これは自作論文への整流であり、主張の形が既知であることの効果を含む。
+2 label-coverage 49 後半「各原理に根拠と未測定の明記を付す」は現行草稿では未達：§3の原理C1〜C9に レッスンへの言及は0件で、根拠は§4の表、未測定は§5に一括されている。
+3 label-coverage 131 採用した定義を本文に明記すべきである。

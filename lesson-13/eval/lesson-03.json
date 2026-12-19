@@ -1,0 +1,100 @@
+{
+ "report": "lesson-03/REPORT.md",
+ "stats": {
+  "sentences": 69,
+  "assertive": 12
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Claim1.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim2.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim3.lean",
+    "attempt": false,
+    "sorry": 1,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 1,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 3,
+   "sentence": "core には `Nat.Prime` がないため、 素数の定義自体を明示的に置いた（今回の課題ではそれが本題である）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 28,
+   "sentence": "`not_primeB_zero : ¬ PrimeB 0`（定義Bでも0は素数にならない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 46,
+   "sentence": "主張2・3では定義Aを採用し、各ファイルで明示した。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 54,
+   "sentence": "定義Bは「1と自分自身でしか割れない」という 日常的な言い換えをそのまま形式化したもので、1については「1と自分自身」が同一対象に 潰れるため真になる。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 92,
+   "sentence": "定義域（0・1を含むか）と空積の規約は読みごとに明示した。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 96,
+   "sentence": "規約の未指定が読みの分岐として現れたものである。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 103,
+   "sentence": "読みCの n=1 は空リストによるもので、空積=1という規約が仕事をしている。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 103,
+   "sentence": "読みDにより、その規約依存は n=1 の一点に局在することが確認できる。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 165,
+   "sentence": "文の形式化と、 読みCへの含意までは完了している。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 184,
+   "sentence": "合成数の定義として「素数でないこと」を採ると0と1が合成数になる。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 187,
+   "sentence": "読みAの文 `∀ k, ∃ N, ∀ n ≥ N, k * countNonComp n ≤ n` は 「非合成数の自然密度が0」と同値な形を、実数・極限なしで書いたものである。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 189,
+   "sentence": "したがって未解決部分は読みAの解析的核一点に局在している。"
+  }
+ ]
+}

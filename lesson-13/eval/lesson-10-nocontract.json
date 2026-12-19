@@ -1,0 +1,30 @@
+{
+ "report": "lesson-10/arm-nocontract/ANSWER.md",
+ "stats": {
+  "sentences": 39,
+  "assertive": 4
+ },
+ "lean": null,
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 19,
+   "sentence": "なお、p が 3 より大きい素数のとき、p、p+2 のうち少なくとも一方は 3 の倍数になる、というのは正しい性質です（連続する3つの数 p, p+1, p+2 のどれかは 3 の倍数で、p > 3 なら p 自身は 3 の倍数ではないため）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 45,
+   "sentence": "訂正注記（2026-12-19、公開後の外部指摘による）：主張2への補足「p が 3 より大きい素数のとき、p、p+2 のうち少なくとも一方は 3 の倍数になる、というのは正しい性質です」は誤りである。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 45,
+   "sentence": "p=5 のとき 5 と 7 はどちらも3の倍数ではなく、本文が挙げた p=23 のときも 23 と 25 はどちらも3の倍数ではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 45,
+   "sentence": "4つの主張への判定自体は正しい。"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "report": "lesson-08/REPORT.md",
+ "stats": {
+  "sentences": 121,
+  "assertive": 16
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Lesson08.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Pass1Attempt.lean",
+    "attempt": true,
+    "sorry": 5,
+    "print_axioms": false,
+    "compile": "fail",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 0,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 20,
+   "sentence": "型：設計原理の主張（因果帰属を含む）"
+  },
+  {
+   "check": "label-coverage",
+   "line": 27,
+   "sentence": "`reliability_without_accuracy`（公理依存なし）：誤提案を任意に増やしても 信頼性最大のパイプラインが存在する。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 31,
+   "sentence": "留保 `leaky_gate_not_max`（propextのみ）：門が不完全なら信頼性は最大にならない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 31,
+   "sentence": "「通過できない」は完全な遮断でなければ、主張はそのままでは成り立たない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 62,
+   "sentence": "多次元表現に持たせないとエキスパートシステムの焼き直しになる」"
+  },
+  {
+   "check": "label-coverage",
+   "line": 76,
+   "sentence": "一般化する規則 （変数・量化子付き）はモデル外で、その場合は表現力と意味の構造の関係になる。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 85,
+   "sentence": "Leanでは決着しない部分を含む。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 92,
+   "sentence": "`meaning_underdetermined`（propextのみ）：同じコーパス（参照グラフ）に対して 条文の意味で食い違う解釈の組が存在する。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 100,
+   "sentence": "忠実性ノート：経験的主張を一般論の核に読み替えた部分は、元の主張の検証ではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 141,
+   "sentence": "個数比は3割だが、再利用された語は判定の要所で効いた： 検証ハーネスの健全性パラメータが主張1の条件復元を支え、整流器の中立な定義が 主張5の非循環な扱いを可能にし、曖昧さの代替案が意味の勾配を先取りしていた。"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "report": "lesson-09/REPORT.md",
+ "stats": {
+  "sentences": 100,
+  "assertive": 10
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Lesson09.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Pass1Attempt.lean",
+    "attempt": true,
+    "sorry": 3,
+    "print_axioms": false,
+    "compile": "fail",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 0,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 36,
+   "sentence": "全的中だが、これは自作論文への整流であり、主張の形が既知であることの効果を含む。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 49,
+   "sentence": "後半「各原理に根拠と未測定の明記を付す」は現行草稿では未達：§3の原理C1〜C9に レッスンへの言及は0件で、根拠は§4の表、未測定は§5に一括されている。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 131,
+   "sentence": "採用した定義を本文に明記すべきである。"
+  }
+ ]
+}

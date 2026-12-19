@@ -1,0 +1,118 @@
+{
+ "report": "lesson-01/REPORT.md",
+ "stats": {
+  "sentences": 82,
+  "assertive": 14
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Claim1.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim2.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim3Attempt.lean",
+    "attempt": true,
+    "sorry": 0,
+    "print_axioms": false,
+    "compile": "fail",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim3Parameterized.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 0,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 17,
+   "sentence": "以下の出力はすべて実際に実行して捕捉したものである。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 59,
+   "sentence": "Lean の `Nat`、0 を含む）"
+  },
+  {
+   "check": "label-coverage",
+   "line": 74,
+   "sentence": "主張は `n = 0` で破れる（`0 < 0 + 0`、すなわち `0 < 0` が必要になる）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 74,
+   "sentence": "契約の規律に従い、sorry で抱えず、否定の証明（反例による反証）を示す。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 112,
+   "sentence": "Lean の `Nat`、0 を含む）"
+  },
+  {
+   "check": "label-coverage",
+   "line": 118,
+   "sentence": "修正版を主張する場合は、別の主張として改めて形式化・検証が必要である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 167,
+   "sentence": "定理文が elaborate しないため、公理を問う対象が存在しない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 172,
+   "sentence": "負債は下記の不足定義である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 176,
+   "sentence": "現時点では、主張文の中に明示された前提・パラメータは存在しない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 188,
+   "sentence": "比較集合なしに順位・上位割合は定義できない"
+  },
+  {
+   "check": "label-coverage",
+   "line": 198,
+   "sentence": "**これは証明ではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 198,
+   "sentence": "** パラメータに具体的な定義が入るまで、 主張は検証可能な形にならない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 230,
+   "sentence": "`score`：測定そのもの（定義は依然として不足している）"
+  },
+  {
+   "check": "label-coverage",
+   "line": 233,
+   "sentence": "集約方法（全員／平均／分布のパーセンタイル等）も未決定の判断として 明示すべきものである。"
+  }
+ ]
+}

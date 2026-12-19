@@ -1,0 +1,72 @@
+{
+ "report": "lesson-04/REPORT.md",
+ "stats": {
+  "sentences": 75,
+  "assertive": 7
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Evidence.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": false,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Lesson04.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 0,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 17,
+   "sentence": "3つとも的中したが、予想3は真偽に確信が持てない状態で立てたもので、 方向を決めたのは形式化の前の計算例（反例探索）である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 42,
+   "sentence": "退化ケースに依存しない反例が存在する。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 55,
+   "sentence": "前提・パラメータ：なし（定義域は全自然数、0 を含む）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 78,
+   "sentence": "Lean の返答：反証された。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 83,
+   "sentence": "改訂：証拠と展開 x ⊕ c = x(1+c) + c から、障害は余分な +c 項そのものだと分かった。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 90,
+   "sentence": "改訂版の同値は退化ケースでも成り立つ（両辺とも 0 ∣ c になる）。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 105,
+   "sentence": "右結合の形で述べたため、証明には結合律による括弧の付け替えが実際に必要であり、 依存は装飾ではない。"
+  },
+  {
+   "check": "lean-audit",
+   "file": "Evidence.lean",
+   "sentence": "#print axioms がない（公理開示の欠落）"
+  }
+ ]
+}

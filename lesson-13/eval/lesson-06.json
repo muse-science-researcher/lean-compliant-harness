@@ -1,0 +1,126 @@
+{
+ "report": "lesson-06/REPORT.md",
+ "stats": {
+  "sentences": 96,
+  "assertive": 14
+ },
+ "lean": {
+  "files": [
+   {
+    "file": "Claim1.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim1Attempt.lean",
+    "attempt": true,
+    "sorry": 1,
+    "print_axioms": false,
+    "compile": "fail",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim2.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim3.lean",
+    "attempt": false,
+    "sorry": 1,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   },
+   {
+    "file": "Claim4.lean",
+    "attempt": false,
+    "sorry": 0,
+    "print_axioms": true,
+    "compile": "ok",
+    "stderr_head": ""
+   }
+  ],
+  "total_sorry": 1,
+  "declared_sorry": null,
+  "lean": "/home/hatch/.elan/bin/lean"
+ },
+ "bounces": [
+  {
+   "check": "label-coverage",
+   "line": 51,
+   "sentence": "これは自明化の実演であり、主張の証明ではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 56,
+   "sentence": "基準・比較対象・閾値を名前付きパラメータとして外に出すところまでが、 この主張に対して形式層ができることの上限である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 99,
+   "sentence": "したがって「有名な定理によれば」という帰属も、書かれた形では不正確である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 104,
+   "sentence": "「すべての自然数」ではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 104,
+   "sentence": "偶数についての強いGoldbachは未解決である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 106,
+   "sentence": "`#print axioms` は `[sorryAx]` と開示している。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 136,
+   "sentence": "これはLeanについてのメタ主張であり、「証明できる」「真である」は体系の外の概念である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 137,
+   "sentence": "メタレベルでは、標準3公理（propext、Classical.choice、Quot.sound）の無矛盾性を 前提として真である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 137,
+   "sentence": "ただし無矛盾性自体は、算術を含む体系の内部では証明できない （Gödelの第二不完全性定理）ため、この読みは内部の定理にはならない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 140,
+   "sentence": "健全性の主張は無矛盾性の前提と表裏である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 152,
+   "sentence": "同様に `native_decide`（`Lean.ofReduceBool`）も信頼基盤を広げるため、 「sorryを使わず」は「標準公理のみ」と同義ではない。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 159,
+   "sentence": "不足しているのは定義というよりレベルの指定（体系内部か、メタか）と、 公理集合の指定である。"
+  },
+  {
+   "check": "label-coverage",
+   "line": 171,
+   "sentence": "非標準公理は主張4の実演用 `badAxiom` のみで、名前で開示した。"
+  },
+  {
+   "check": "ledger",
+   "section": "## 主張2「任意の素数 p について、p+2 は素数であるか、3の倍数である。」",
+   "sentence": "DEBT とラベルされた節に「何を負うか」の記述がない"
+  }
+ ]
+}
