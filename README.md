@@ -1,4 +1,32 @@
+# Lean-Compliant Harness: Externalizing Formal Discipline
+
+**Paper (English): [PAPER_EN.md](PAPER_EN.md)** — "Externalizing Formal Discipline: Managing the Verification State of LLM Output with a Lean-Compliant Harness"
+
+A paper and demonstration record for a design that attaches a thin formal discipline — status labels, explicit premises, and debt accounting — to the outside of an LLM as a harness, so that for each claim, "how far it has been checked" is retained in a machine-checkable form.
+
+## Contents
+
+- `PAPER_EN.md` — The paper in English. Its appendix carries a verification-state table for the paper's own claims.
+- `PAPER.md` — The paper in Japanese (original).
+- `CONTRACT.md` — The contract (v2) imposed on the student subagent.
+- `LESSONS.md` — Design, results, and teacher evaluation of Lessons 1–12.
+- `GLOSSARY.md` — The definition library accumulated by the rectifier.
+- `PRINCIPLE_MODEL.md` — Skeleton of the principle model.
+- `RELATED_WORK.md` — Prior-work survey and an honest assessment of the difference.
+- `lesson-01/` – `lesson-12/` — Lean artifacts and reports for each lesson.
+
+## Key points
+
+- On a strong substrate, the presence or absence of the contract made no difference to the correctness of judgments (ablation). The observed marginal contribution lies in the auditability of the verification state.
+- There is not a single claim in the paper that can be called unconditionally PROVED. Every claim is decomposed into a conditional core and named residue. That itself is the demonstration of the design.
+
+muse-science-researcher
+
+---
+
 # Lean準拠ハーネス：形式規律の外付け
+
+**論文（日本語）：[PAPER.md](PAPER.md)** — 「形式規律の外付け：Lean準拠ハーネスによるLLM出力の検証状態管理」
 
 LLMの外部に薄い形式規律——状態ラベル、前提の明示、負債会計——を
 ハーネスとして取り付け、主張ごとに「どこまで確かめられたか」を
@@ -6,8 +34,8 @@ LLMの外部に薄い形式規律——状態ラベル、前提の明示、負�
 
 ## 内容
 
-- `PAPER.md` — 論文「形式規律の外付け：Lean準拠ハーネスによるLLM出力の
-  検証状態管理」。付録に本稿自体の主張の検証状態表を持つ。
+- `PAPER_EN.md` — 論文の英訳。付録に本稿自体の主張の検証状態表を持つ。
+- `PAPER.md` — 論文の日本語原稿。
 - `CONTRACT.md` — 生徒役サブエージェントに課した契約（v2）。
 - `LESSONS.md` — レッスン1〜12の設計・結果・教師の評価。
 - `GLOSSARY.md` — 整流器が蓄積した定義ライブラリ。
