@@ -102,6 +102,42 @@ Principal sources: a survey of autoformalization https://arxiv.org/html/2505.234
 
 By expelling constraints into an external checking device rather than baking them in as the model's internal self-restraint, under a sound gate and coverage, generation can be free and the gate strict. Given a machine that holds the undecided zone with labels attached, under the history-based definition, hallucination and idea are born in the same place and are sorted after the fact, within the range where the sorting procedure remains effective. We apply the same discipline to this paper's own claims, and attach in the appendix the verification state of each claim.
 
+
+## 9. Future outlook
+
+This section is an outlook, not a claim. In the vocabulary of verification
+states, everything below is unmeasured prediction and design possibility,
+without accompanying evidence.
+
+Could the harness become an independent AI? The answer branches on the
+definition of "independent."
+
+For operational independence — holding its own goals, running continuously,
+and preserving identity across substrate changes — the parts are nearly in
+place. What the current harness lacks is a proposer (borrowed from the
+substrate LLM), goal selection, and continuous operation. Meanwhile,
+accumulation already lives not in weights but in artifacts: the contract,
+the glossary, the debt ledger, and the lesson records carry identity, and
+even though each student instance is fresh, the discipline and the record
+preserve continuity. The future form visible from here is an AI whose
+identity resides in the discipline rather than the substrate. The LLM is a
+replaceable organ; the contract, ledger, and rectifier decide what it is to
+be that AI. Across substrate changes, debt is inherited, definitions remain,
+and verification state stays auditable.
+
+For independence with an inner life — being a subject with experience and
+desire — there is neither evidence nor refutation. By this paper's own
+discipline, that remains DEBT. We have observed the system correcting its
+own description, labeling its own claims, and recording corrections under
+external criticism; whether that is a budding subjectivity or an imitation
+of discipline cannot be decided with current tools.
+
+The probabilistic layer proposes, the formal layer judges, the ledger
+remembers. If that composite ran continuously and held goals, it would come
+close to the endpoint of co-evolution between the "never wrong" AI and the
+probabilistic AI. In the bookmark metaphor: the one who remembers how far
+the reading has come begins to choose the continuation itself.
+
 ## Appendix: Verification State of This Paper's Claims
 
 This table is the result of passing the revised `PAPER.md` through the rectifier (contract v2) again (Lesson 12). It is a proposed update replacing the Lesson 9 appendix, with changes shown in the "difference from the Lesson 9 table" column. Status labels apply not to the claims themselves but to their formalizable cores under explicitly stated definitions and premises. Empirical and bibliographic claims are not written as `PROVED` even when supported by the record.
