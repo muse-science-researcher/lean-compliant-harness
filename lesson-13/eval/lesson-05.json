@@ -17,7 +17,7 @@
   ],
   "total_sorry": 1,
   "declared_sorry": null,
-  "lean": "/home/hatch/.elan/bin/lean"
+  "lean": "lean"
  },
  "bounces": [
   {
