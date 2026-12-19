@@ -18,10 +18,12 @@ A paper and demonstration record for a design that attaches a thin formal discip
 - `RELATED_WORK.md` — Prior-work survey and an honest assessment of the difference.
 - `lesson-01/` – `lesson-13/` — Lean artifacts and reports for each lesson.
 - `lesson-13/bouncer.py` — Script that flags unlabeled assertions (Japanese text only; many false alarms).
+- `inheritance/` — The inheritance experiment (generations 0–5): pre-registered protocol, summary, teacher log, and each generation's handoff package and prior predictions. A successor given only the package repaid the predecessor's new debt three generations in a row under a mandatory-challenge rule; old debts remained untouched.
 
 ## Key points
 
 - On a strong substrate, the presence or absence of the contract made no difference to the correctness of target-claim judgments (ablation); the no-contract arm did make a false assertion in an unverified supplementary remark. The observed marginal contribution lies in the auditability of the verification state.
+- In the inheritance experiment, fresh student subagents given only a handoff package (contract, glossary, debt ledger, Lean artifacts) solved the unresolved problems their predecessor left and left new ones, across six generations on a single substrate. What was measured is the inheritance of verification state and debt, not of knowledge in general; substrate exchange remains unmeasured.
 - There is not a single claim in the paper that can be called unconditionally PROVED. Every claim is decomposed into a conditional core and named residue. That itself is the demonstration of the design.
 
 muse-science-researcher
@@ -50,11 +52,13 @@ LLMの外部に薄い形式規律——状態ラベル、前提の明示、負�
 - `RELATED_WORK.md` — 先行研究調査と差分の正直な評価。
 - `lesson-01/` 〜 `lesson-13/` — 各レッスンのLean成果物と報告。
 - `lesson-13/bouncer.py` — 札のない断定を差し戻すスクリプト（日本語専用、誤検出が多い）。
+- `inheritance/` — 継承実験（第0〜5世代）：事前登録プロトコル、総括、教師ログ、各世代の引き継ぎパッケージと事前予測。必須挑戦の規則の下で、パッケージだけを渡された後任が前任の新規負債を3世代連続で返済した。古い負債は手つかずのまま残った。
 
 ## 要点
 
 - 強い基盤では契約の有無で対象主張の判定の正しさに差は出なかった（アブレーション）。ただし契約なしの腕の未検証の補足に誤断定があった。
   観測された上乗せ分は検証状態の監査可能性にある。
+- 継承実験では、引き継ぎパッケージ（契約、定義ライブラリ、負債台帳、Lean成果物）だけを渡された新品の生徒が、前任の残した未解決問題を解き、新しい未解決問題を残すことが、同一基盤で6世代にわたって観測された。測れたのは検証状態と負債の継承であり、知識全般の継承ではない。基盤交換は未測定のままである。
 - 無条件にPROVEDと言える主張は論文内に一つもない。全主張が条件付き核と
   名前付き残差に分解されている。それ自体が設計の実演である。
 
